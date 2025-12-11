@@ -1,5 +1,9 @@
 package entity;
 
+import entity.observer.DirectionObserver;
+import entity.state.SnakeAliveState;
+import entity.state.SnakeDiedState;
+
 import java.util.ArrayList;
 import java.util.List;
 

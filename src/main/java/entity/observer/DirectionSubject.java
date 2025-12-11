@@ -1,4 +1,6 @@
-package entity;
+package entity.observer;
+
+import entity.Direction;
 
 import java.util.ArrayList;
 import java.util.List;

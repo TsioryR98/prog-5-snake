@@ -2,7 +2,7 @@ package entity.commands;
 
 import entity.Command;
 import entity.Direction;
-import entity.DirectionSubject;
+import entity.observer.DirectionSubject;
 
 public class MoveDown implements Command {
     private final DirectionSubject directionSubject;

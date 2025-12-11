@@ -1,4 +1,6 @@
-package entity;
+package entity.state;
+
+import entity.SnakeState;
 
 public class SnakeDiedState implements SnakeState {
     @Override

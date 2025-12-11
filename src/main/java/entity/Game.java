@@ -4,6 +4,7 @@ import entity.commands.MoveDown;
 import entity.commands.MoveLeft;
 import entity.commands.MoveRight;
 import entity.commands.MoveUp;
+import entity.observer.DirectionSubject;
 
 import java.io.IOException;
 
